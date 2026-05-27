@@ -1,0 +1,48 @@
+What is javascript ?
+js is a programming language that was build to intract with element od browser's web page 
+
+their are three part of js
+
+    1st is ECMA Script that privide core functionality 
+
+    2nd is DOM that provide interface for intracting with elements of web page 
+
+    3rd is BOM this provides APIs to intract with webpage . 
+
+
+Identifiers
+An identifier is a name we choose for variables, parameters, functions, classes, etc.
+
+An identifier name starts with a letter (a-z, or A-Z), an underscore(_), or a dollar sign ($) and is followed by a sequence of characters including (a-z, A-Z), numbers (0-9), underscores (_), and dollar signs ($).
+Identifiers in JavaScript are case-sensitive. For example, the message is different from the Message
+
+
+Expression in JS 
+        an expression is the piece of code that evaluate the som value , like : 2+3
+
+
+variables in JavaScript 
+        A variable is a label that references a value like a number or string. Before using a variable, you need to declare it.
+
+        Declaring a variable
+        To declare a variable, you use the var keyword followed by the variable name as follows:
+
+        var variableName;
+
+        ex: var a;
+            var Message;
+
+            agar hum value assign nahi karte to by default eski value undefiend rahti he
+
+            
+            Variable names are case-sensitive. This means that the message and Message are different variables.
+Variable names can only contain letters, numbers, underscores, or dollar signs and cannot contain spaces. Also, variable names must begin with a letter, an underscore (_) or a dollar sign ($).
+Variable names cannot use the reserved words.
+By convention, variable names use camelCase like message, yourAge, and myName.
+
+
+Summary
+A variable is a label that references a value.
+Use the let keyword to declare a variable.
+An undefined variable is a variable that has been declared but not initialized while an undeclared variable is a variable that has not been declared.
+Use the const keyword to define a readonly reference to a value.
